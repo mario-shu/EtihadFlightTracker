@@ -1527,9 +1527,9 @@
     "note": "系統即時抓取 (Basic NT$ 123,009 + Value 升等 NT$ 5,333 = Value 總價 NT$ 128,342)"
   },
   {
-    "timestamp": "2026-12-04T14:55:44+08:00",
+    "timestamp": "2026-12-04T19:34:10+08:00",
     "dateStr": "2026-12-04",
-    "timeStr": "14:55",
+    "timeStr": "19:34",
     "totalPriceTwd": 126389,
     "basicPriceTwd": 121056,
     "fareUpgradeTwd": 5333,
