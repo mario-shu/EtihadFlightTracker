@@ -1755,5 +1755,51 @@
     "status": "Verified",
     "source": "Google Flights (Live Etihad Direct)",
     "note": "系統即時抓取 (Basic NT$ 121,160 + Value 升等 NT$ 5,333 = Value 總價 NT$ 126,493)"
+  },
+  {
+    "timestamp": "2026-12-09T15:42:16+08:00",
+    "dateStr": "2026-12-09",
+    "timeStr": "15:42",
+    "totalPriceTwd": 126429,
+    "basicPriceTwd": 121096,
+    "fareUpgradeTwd": 5333,
+    "currency": "TWD",
+    "adultCount": 3,
+    "childCount": 1,
+    "averagePerPerson": 31607.25,
+    "cabinClass": "Economy",
+    "fareCategory": "Value",
+    "keyMatched": {
+      "outbound": [
+        "EY 899",
+        "EY 61"
+      ],
+      "inbound": [
+        "EY 34",
+        "EY 898"
+      ]
+    },
+    "leg1": {
+      "route": "TPE -> LHR",
+      "departure": "19:40",
+      "arrival": "07:00 (+1天)",
+      "date": "2027-07-01",
+      "transit": "1次中轉 1小時25分鐘"
+    },
+    "leg2": {
+      "route": "CDG -> TPE",
+      "departure": "21:50",
+      "arrival": "10:00 (+2天)",
+      "date": "2027-07-09",
+      "transit": "1次中轉"
+    },
+    "equipmentCheck": {
+      "isA380Confirmed": true,
+      "flagshipFlight": "EY 61",
+      "aircraft": "Airbus A380"
+    },
+    "status": "Verified",
+    "source": "Google Flights (Live Etihad Direct)",
+    "note": "系統即時抓取 (Basic NT$ 121,096 + Value 升等 NT$ 5,333 = Value 總價 NT$ 126,429)"
   }
 ]
