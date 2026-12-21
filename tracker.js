@@ -326,7 +326,7 @@ async function runTracker() {
   }
 }
 
-async function runTrackerWithRetry(maxRetries = 3) {
+async function runTrackerWithRetry(maxRetries = 6) {
   for (let attempt = 1; attempt <= maxRetries; attempt++) {
     console.log(`\n====================================================`);
     console.log(`[${new Date().toLocaleString()}] 啟動阿提哈德機票追蹤 (第 ${attempt}/${maxRetries} 次嘗試)...`);
@@ -336,15 +336,16 @@ async function runTrackerWithRetry(maxRetries = 3) {
       return result;
     }
     if (attempt < maxRetries) {
-      console.log(`⚠️ 第 ${attempt} 次抓取未能成功取得票價，等待 6 秒後進行第 ${attempt + 1} 次重試...`);
-      await new Promise(r => setTimeout(r, 6000));
+      const waitMs = Math.min(6000 * attempt, 30000);
+      console.log(`⚠️ 第 ${attempt} 次抓取未能成功取得票價，等待 ${waitMs / 1000} 秒後進行第 ${attempt + 1} 次重試...`);
+      await new Promise(r => setTimeout(r, waitMs));
     }
   }
   return { success: false, error: `已重試 ${maxRetries} 次均未能取得有效票價` };
 }
 
 if (require.main === module) {
-  runTrackerWithRetry(3).then(res => {
+  runTrackerWithRetry(6).then(res => {
     if (!res || !res.success) {
       process.exit(1);
     }
