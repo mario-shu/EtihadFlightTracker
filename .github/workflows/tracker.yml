@@ -1,11 +1,12 @@
 name: Etihad Flight Daily Tracker
 
 on:
-  schedule:
-    # 每天執行一次：台北時間上午 07:15 (UTC 23:15)
-    # 避開整點尖峰負載以避免 GitHub Actions 排程嚴重延遲
-    - cron: '15 23 * * *'
-  workflow_dispatch: # 允許在 GitHub 網頁上手動隨時點擊觸發
+  # 已停用每日自動排程（Google Flights 查詢常失敗）
+  # schedule:
+  #   # 每天執行一次：台北時間上午 07:15 (UTC 23:15)
+  #   # 避開整點尖峰負載以避免 GitHub Actions 排程嚴重延遲
+  #   - cron: '15 23 * * *'
+  workflow_dispatch: # 保留手動觸發：需要時可在 GitHub Actions 頁面點擊 Run workflow
 
 permissions:
   contents: write
